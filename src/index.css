@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500&family=Tenor+Sans&display=swap');
+
+:root {
+  /* Color Palette - Noir Atelier (Warm Espresso & Champagne Gold) */
+  --bg-space: #121011;
+  --bg-primary: #181516;
+  --bg-secondary: #1e1a1b;
+  --bg-tertiary: #282224;
+  --bg-card: #1b1718;
+
+  --text-primary: #f7f3ee;
+  --text-secondary: #d4cdc4;
+  --text-muted: #9c9288;
+  
+  /* Luxury & Editorial Accents */
+  --accent-gold: #d4af37;
+  --accent-gold-light: #ecd28b;
+  --accent-gold-glow: rgba(212, 175, 55, 0.16);
+  
+  --accent-neon: #be4b62;
+  --accent-neon-glow: rgba(190, 75, 98, 0.22);
+  
+  --accent-cyan: #7dd3fc;
+  --accent-emerald: #10b981;
+  
+  /* Glassmorphism & Surface Tokens */
+  --glass-bg: rgba(27, 23, 24, 0.9);
+  --glass-border: rgba(247, 243, 238, 0.09);
+  --glass-border-gold: rgba(212, 175, 55, 0.3);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.38);
+  --glass-blur: blur(14px);
+  
+  /* Typography - Haute Couture Editorial Serif + Fashion Magazine Sans */
+  --font-editorial: 'Bodoni Moda', Georgia, serif;
+  --font-ui: 'Tenor Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Tenor Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Radius & Curves */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  
+  /* Micro Transitions */
+  --transition-instant: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+[data-theme="light"],
+.theme-light {
+  /* Color Palette - Parisian Ivory Atelier (Warm Silk & Burnished Gold) */
+  --bg-space: #f6f2eb;
+  --bg-primary: #fcfaf7;
+  --bg-secondary: #eee8de;
+  --bg-tertiary: #e3dbcf;
+  --bg-card: #ffffff;
+
+  --text-primary: #1c1816;
+  --text-secondary: #4a433d;
+  --text-muted: #756c63;
+  
+  /* Luxury & Editorial Accents */
+  --accent-gold: #9a6b16;
+  --accent-gold-light: #b8860b;
+  --accent-gold-glow: rgba(154, 107, 22, 0.12);
+  
+  --accent-neon: #9f1239;
+  --accent-neon-glow: rgba(159, 18, 57, 0.15);
+  
+  --accent-cyan: #0369a1;
+  --accent-emerald: #047857;
+  
+  /* Glassmorphism & Surface Tokens */
+  --glass-bg: rgba(255, 255, 255, 0.94);
+  --glass-border: rgba(28, 24, 22, 0.1);
+  --glass-border-gold: rgba(154, 107, 22, 0.28);
+  --glass-shadow: 0 8px 28px 0 rgba(28, 24, 22, 0.06);
+  --glass-blur: blur(14px);
+}
+
+[data-theme="light"] body,
+body.theme-light {
+  background-color: var(--bg-space);
+  color: var(--text-primary);
+  background-image: 
+    radial-gradient(circle at 15% 10%, rgba(154, 107, 22, 0.05), transparent 40%),
+    radial-gradient(circle at 85% 90%, rgba(159, 18, 57, 0.03), transparent 45%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-ui);
+  font-weight: 300;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  background-color: var(--bg-space);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(circle at 20% 0%, rgba(212, 175, 55, 0.05), transparent 45%),
+    radial-gradient(circle at 80% 100%, rgba(190, 75, 98, 0.04), transparent 45%);
+}
+
+#root {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+h1, h2 {
+  font-family: var(--font-editorial);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--text-primary);
+}
+
+h3, h4, h5, h6 {
+  font-family: var(--font-ui);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.brand-font {
+  font-family: var(--font-editorial);
+  letter-spacing: 0.06em;
+}
+
+input, button, textarea, select {
+  font-family: var(--font-ui);
+  font-weight: 400;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  outline: none;
+  transition: var(--transition-smooth);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(247, 243, 238, 0.14);
+  border-radius: var(--radius-full);
+}
+
+[data-theme="light"] ::-webkit-scrollbar-thumb,
+.theme-light ::-webkit-scrollbar-thumb {
+  background: rgba(28, 24, 22, 0.18);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.45);
+}
+
+/* Glass Utility */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 22px rgba(212, 175, 55, 0.7);
+  }
+}
+
+@keyframes emeraldPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
+}
+
+@keyframes bounceDot {
+  0%, 80%, 100% {
+    transform: scale(0);
+    opacity: 0.4;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.text-accent-gold {
+  color: var(--accent-gold);
+}
+
+.text-accent-neon {
+  color: var(--accent-neon);
+}

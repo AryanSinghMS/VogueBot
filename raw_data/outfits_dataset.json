@@ -1,0 +1,412 @@
+[
+  {
+    "id": "look_cocktail_glam",
+    "name": "Midnight Velvet & Silk Slip",
+    "category": "Party / Evening Glamour",
+    "gender_target": "Universal / Women Focus",
+    "tags": [
+      "Evening",
+      "Cocktail",
+      "Luxury",
+      "Monochrome",
+      "Gala"
+    ],
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80",
+    "description": "An alluring blend of black silk satin slip dress draped under a tailored structured velvet tuxedo blazer.",
+    "pieces": {
+      "topwear": "Tailored black velvet single-breasted blazer with satin peak lapels",
+      "bottomwear": "Bias-cut midi silk satin slip dress in deep midnight noir",
+      "footwear": "Strappy 90mm pointed stiletto heels with crystal ankle buckles",
+      "accessories": "Sculptural molten gold drop earrings & structured mini leather clutch"
+    },
+    "palette": [
+      {
+        "name": "Obsidian Black",
+        "hex": "#0a0a0c"
+      },
+      {
+        "name": "Champagne Gold",
+        "hex": "#d4af37"
+      },
+      {
+        "name": "Velvet Noir",
+        "hex": "#1c1b22"
+      },
+      {
+        "name": "Silver Mist",
+        "hex": "#e2e8f0"
+      }
+    ],
+    "vibe": "Refined elegance that commands the room without shouting.",
+    "styling_notes": "Maintain minimalist hair with a sleek low bun. Keep makeup focused on a bold crimson red lip or dramatic smokey eye."
+  },
+  {
+    "id": "look_corporate_chic",
+    "name": "The Modern Power Silhouette",
+    "category": "Modern Office / Corporate",
+    "gender_target": "Universal",
+    "tags": [
+      "Workwear",
+      "Tailored",
+      "Minimalist",
+      "Smart",
+      "Interview"
+    ],
+    "image": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=800&q=80",
+    "description": "Deconstructed tailoring meeting contemporary ease. High-waisted wide-leg trousers balanced with a crisp poplin shirt.",
+    "pieces": {
+      "topwear": "Oversized organic cotton poplin button-up in French sky blue or ivory",
+      "bottomwear": "Pleated wide-leg wool-blend trousers in charcoal melange",
+      "footwear": "Polished calfskin almond-toe leather loafers with brass horsebit",
+      "accessories": "Structured leather tote bag, minimalist gold watch & slim leather belt"
+    },
+    "palette": [
+      {
+        "name": "Charcoal",
+        "hex": "#2d3748"
+      },
+      {
+        "name": "Sky Poplin",
+        "hex": "#dbeafe"
+      },
+      {
+        "name": "Ivory Bone",
+        "hex": "#f8fafc"
+      },
+      {
+        "name": "Cognac Leather",
+        "hex": "#78350f"
+      }
+    ],
+    "vibe": "Authoritative yet effortless modern professional prowess.",
+    "styling_notes": "Tuck the front hem loosely into trousers (French tuck). Roll sleeves twice to expose your watch for an approachable executive look."
+  },
+  {
+    "id": "look_brunch_minimal",
+    "name": "Linen Riviera & Cashmere Knit",
+    "category": "Casual Chic / Brunch",
+    "gender_target": "Universal",
+    "tags": [
+      "Brunch",
+      "Warm Weather",
+      "Linen",
+      "Old Money",
+      "Weekend"
+    ],
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+    "description": "Breezy ecru linen trousers paired with a relaxed lightweight knit sweater draped over the shoulders.",
+    "pieces": {
+      "topwear": "Relaxed boatneck rib-knit top in soft oatmeal, layered with draped sweater",
+      "bottomwear": "High-rise tailored linen palazzo trousers in ecru",
+      "footwear": "Minimalist leather slide sandals or woven espadrilles",
+      "accessories": "Tortoiseshell acetate sunglasses, woven raffia tote, thin gold chain"
+    },
+    "palette": [
+      {
+        "name": "Ecru Linen",
+        "hex": "#f5f0ea"
+      },
+      {
+        "name": "Warm Oatmeal",
+        "hex": "#d6c7b2"
+      },
+      {
+        "name": "Espresso",
+        "hex": "#38220f"
+      },
+      {
+        "name": "Sunlit Gold",
+        "hex": "#eab308"
+      }
+    ],
+    "vibe": "Quiet luxury and sun-soaked relaxation with zero friction.",
+    "styling_notes": "Pair with subtle nude gloss and gold hoop earrings. Ensure linen trousers sit at natural waist height."
+  },
+  {
+    "id": "look_streetwear_90s",
+    "name": "Neo-Tokyo Oversized Streetwear",
+    "category": "Streetwear / Grunge",
+    "gender_target": "Universal",
+    "tags": [
+      "Streetwear",
+      "Urban",
+      "Oversized",
+      "Sneakers",
+      "90s"
+    ],
+    "image": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
+    "description": "Heavyweight boxy washed hoodie layered over a distressed vintage wash graphic tee and utilitarian parachute cargo pants.",
+    "pieces": {
+      "topwear": "450 GSM drop-shoulder boxy hoodie in vintage washed faded black",
+      "bottomwear": "Wide-leg technical nylon parachute pants with toggle drawstrings",
+      "footwear": "Chunky retro court sneakers (New Balance 550 / Jordan 1 OG)",
+      "accessories": "Crossbody tactical nylon pouch & silver curb chain necklace"
+    },
+    "palette": [
+      {
+        "name": "Faded Black",
+        "hex": "#1e1e24"
+      },
+      {
+        "name": "Concrete Grey",
+        "hex": "#64748b"
+      },
+      {
+        "name": "Electric Cyan",
+        "hex": "#06b6d4"
+      },
+      {
+        "name": "Chalk White",
+        "hex": "#f1f5f9"
+      }
+    ],
+    "vibe": "Raw urban energy with functional streetwear flair.",
+    "styling_notes": "Cinch ankle toggles on parachute pants slightly above shoe collar to spotlight sneaker retro colorway."
+  },
+  {
+    "id": "look_dark_academia",
+    "name": "Oxford Scholar Heritage",
+    "category": "Dark Academia / Autumn",
+    "gender_target": "Universal",
+    "tags": [
+      "Dark Academia",
+      "Vintage",
+      "Tweed",
+      "Wool",
+      "College"
+    ],
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+    "description": "Rich British tailoring inspired by literature halls: houndstooth wool blazer, fine turtleneck, and tailored pleated trousers.",
+    "pieces": {
+      "topwear": "Merino wool fine-gauge turtleneck sweater in deep forest green under houndstooth blazer",
+      "bottomwear": "High-waisted tailored wool trousers in chocolate brown",
+      "footwear": "Burnished oxblood brogues or Chelsea ankle boots in full-grain leather",
+      "accessories": "Vintage leather satchel, gold signet ring, spectacles & wool scarf"
+    },
+    "palette": [
+      {
+        "name": "Deep Forest",
+        "hex": "#1c3d2f"
+      },
+      {
+        "name": "Houndstooth Tweed",
+        "hex": "#443b35"
+      },
+      {
+        "name": "Oxblood Red",
+        "hex": "#4a0e17"
+      },
+      {
+        "name": "Parchment",
+        "hex": "#e8dcce"
+      }
+    ],
+    "vibe": "Intellectual romance, stormy libraries, and timeless heritage wool.",
+    "styling_notes": "Add a leather messenger bag and vintage brass ring accessories to complete the scholarly aesthetic."
+  },
+  {
+    "id": "look_festive_royal",
+    "name": "Modern Royal Indowestern Fusion",
+    "category": "Festive & Wedding",
+    "gender_target": "Universal / Indo-Western",
+    "tags": [
+      "Ethnic",
+      "Royal",
+      "Festive",
+      "Embroidery",
+      "Wedding"
+    ],
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
+    "description": "Contemporary Indo-Western ensemble featuring an asymmetrical structured bandhgala/kurta jacket with zari embroidery.",
+    "pieces": {
+      "topwear": "Raw silk tailored asymmetric jacket kurta with subtle tone-on-tone zari trim",
+      "bottomwear": "Tapered pleated churidar trousers or straight cigarette pants",
+      "footwear": "Handcrafted embroidered velvet juttis or burnished leather monkstraps",
+      "accessories": "Antique gold brooch with emerald stone, silk pocket square"
+    },
+    "palette": [
+      {
+        "name": "Royal Emerald",
+        "hex": "#064e3b"
+      },
+      {
+        "name": "Antique Zari Gold",
+        "hex": "#d4af37"
+      },
+      {
+        "name": "Raw Silk Cream",
+        "hex": "#fdfbf7"
+      },
+      {
+        "name": "Midnight Maroon",
+        "hex": "#581c87"
+      }
+    ],
+    "vibe": "Majestic celebration blending cultural heritage with sleek modern tailoring.",
+    "styling_notes": "Pin brooch on left lapel. Keep wrist accessories minimal\u2014a classic gold-accented watch is optimal."
+  },
+  {
+    "id": "look_summer_resort",
+    "name": "Amalfi Coast Riviera",
+    "category": "Resort & Vacation",
+    "gender_target": "Universal",
+    "tags": [
+      "Summer",
+      "Vacation",
+      "Resort",
+      "Breezy",
+      "Beach"
+    ],
+    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80",
+    "description": "Camp collar open-weave crochet shirt styled with breathable pleated shorts and woven accessories.",
+    "pieces": {
+      "topwear": "Camp-collar textured knit shirt in terracotta and cream geometric stripes",
+      "bottomwear": "Tailored 6-inch inseam linen-cotton shorts in sand stone",
+      "footwear": "Italian suede driving moccasins or leather strap sandals",
+      "accessories": "Straw Panama hat with black band, woven leather bracelet, polarized shades"
+    },
+    "palette": [
+      {
+        "name": "Terracotta",
+        "hex": "#9a3412"
+      },
+      {
+        "name": "Sand Stone",
+        "hex": "#e7e5e4"
+      },
+      {
+        "name": "Aegean Blue",
+        "hex": "#0284c7"
+      },
+      {
+        "name": "Olive Leaf",
+        "hex": "#65a30d"
+      }
+    ],
+    "vibe": "Carefree Mediterranean charm basking under warm golden hour skies.",
+    "styling_notes": "Leave top two buttons unbuttoned. Roll short sleeves slightly for coastal summer relaxation."
+  },
+  {
+    "id": "look_retro_70s",
+    "name": "Studio 74 Retro Luxe",
+    "category": "Vintage & Retro",
+    "gender_target": "Universal",
+    "tags": [
+      "Retro",
+      "70s",
+      "Flair",
+      "Statement",
+      "Vintage"
+    ],
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80",
+    "description": "A tribute to the golden decade of disco and rock glamour: wide-lapel silk shirt, flared denim, and stacked leather boots.",
+    "pieces": {
+      "topwear": "Printed silk crepe shirt with dagger collar unbuttoned at the collarbone",
+      "bottomwear": "High-rise flared dark wash denim or corduroy bell-bottoms",
+      "footwear": "Stacked cuban-heel leather boots in cognac brown",
+      "accessories": "Aviator amber-tinted sunglasses & hammered brass medallion chain"
+    },
+    "palette": [
+      {
+        "name": "Mustard Gold",
+        "hex": "#ca8a04"
+      },
+      {
+        "name": "Rust Amber",
+        "hex": "#b45309"
+      },
+      {
+        "name": "Deep Indigo",
+        "hex": "#1e3a8a"
+      },
+      {
+        "name": "Cognac",
+        "hex": "#78350f"
+      }
+    ],
+    "vibe": "Rockstar swagger infused with unapologetic vintage confidence.",
+    "styling_notes": "Ensure jeans break right over top of boots. Layer 2-3 thin brass pendant chains for full 70s rock flare."
+  },
+  {
+    "id": "look_y2k_cyber",
+    "name": "Y2K Cyberpunk Futuristic Minimalist",
+    "category": "Y2K / Futuristic",
+    "gender_target": "Universal",
+    "tags": [
+      "Y2K",
+      "Cyberpunk",
+      "Metallic",
+      "Edgy",
+      "Nightlife"
+    ],
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+    "description": "Silver metallic utility windbreaker with translucent mesh undershirt and wide technical track pants.",
+    "pieces": {
+      "topwear": "Metallic chrome zip-up jacket over fine grey mesh base layer",
+      "bottomwear": "Low-slung technical cargo track pants with metallic side stripe",
+      "footwear": "Futuristic thick-soled chunky dad sneakers",
+      "accessories": "Wrap-around silver visor sunglasses & chain link harness"
+    },
+    "palette": [
+      {
+        "name": "Chrome Silver",
+        "hex": "#94a3b8"
+      },
+      {
+        "name": "Charcoal Slate",
+        "hex": "#334155"
+      },
+      {
+        "name": "Neon Lime",
+        "hex": "#84cc16"
+      },
+      {
+        "name": "Jet Black",
+        "hex": "#0f172a"
+      }
+    ],
+    "vibe": "Futuristic electronic music festival aesthetic meets late 90s cyber optimism.",
+    "styling_notes": "Sleek back hair with wet look styling gel to heighten cyberpunk aesthetic."
+  },
+  {
+    "id": "look_rainy_trench",
+    "name": "Rainy City Waterproof Trench & Boots",
+    "category": "Seasonal & Weather",
+    "gender_target": "Universal",
+    "tags": [
+      "Rainy Day",
+      "Weather",
+      "Trench Coat",
+      "Waterproof",
+      "Monsoon"
+    ],
+    "image": "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=80",
+    "description": "Double-breasted gabardine trench coat styled over cashmere sweater and luggage-leather lug-sole boots.",
+    "pieces": {
+      "topwear": "Heritage double-breasted honey tan trench coat over crewneck wool sweater",
+      "bottomwear": "Water-resistant dark navy selvedge jeans or tapered trousers",
+      "footwear": "Waterproof lug-sole leather Chelsea boots in ebony",
+      "accessories": "Compact wooden handle umbrella & waterproof leather tote"
+    },
+    "palette": [
+      {
+        "name": "Honey Tan",
+        "hex": "#d97706"
+      },
+      {
+        "name": "Storm Blue",
+        "hex": "#1e293b"
+      },
+      {
+        "name": "Ebony Leather",
+        "hex": "#1c1917"
+      },
+      {
+        "name": "Heather Grey",
+        "hex": "#94a3b8"
+      }
+    ],
+    "vibe": "Sophisticated urban protection against monsoon drizzle and stormy city winds.",
+    "styling_notes": "Tie trench belt into a relaxed knot rather than buckling for an effortless Parisian drape."
+  }
+]
